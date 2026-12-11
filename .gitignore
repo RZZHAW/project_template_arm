@@ -1,0 +1,23 @@
+# Ignore all .docx - files
+*.docx
+
+# ARM-Projekt: Rohdaten und aufbereitete Daten
+/data/raw/
+/data/processed/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python-Zwischenspeicher
+__pycache__/
+*.pyc
+
+# Virtuelle Python-Umgebungen
+.venv/
+venv/
+
+# Zugangsdaten und Umgebungsvariablen
+.env
+
+# Lokale Datenbankdatei (328 MB, zu gross fuer GitHub)
+/db/
